@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "For smooth page transitions and scroll-triggered animations to make the site feel premium"
+  "lucide-react": "For modern, crisp icons throughout the application"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/generator-repair/public/images/hero-generator.png"
+    description: "A large modern industrial generator in a clean, brightly lit setting with warm orange and dark navy blue ambient lighting, highly detailed, professional photography, dramatic angle"
+    aspect_ratio: "16:9"
+  - path: "artifacts/generator-repair/public/images/technician.png"
+    description: "A professional African male technician in a clean navy blue uniform inspecting a generator, warm lighting, trustworthy expression, shallow depth of field"
+    aspect_ratio: "3:4"
+  - path: "artifacts/generator-repair/public/images/parts.png"
+    description: "Close up of shiny metallic generator engine parts, pristine condition, deep navy blue background with a subtle warm orange backlight, macro photography"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a frontend-only application for a service business.
+  - Forms use simulated local state for submission feedback since there is no backend API defined.
+  - Using a custom theme with deep orange/amber and dark navy to reflect the brand's trustworthy and energetic identity.
